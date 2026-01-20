@@ -1,0 +1,31 @@
+Tables: [('users',), ('profiles',), ('interests',)]
+
+Schema for users:
+(0, 'id', 'INTEGER', 1, None, 1)
+(1, 'role', 'VARCHAR', 0, None, 0)
+(2, 'full_name', 'VARCHAR', 1, None, 0)
+(3, 'email', 'VARCHAR', 0, None, 0)
+(4, 'phone', 'VARCHAR', 0, None, 0)
+(5, 'password_hash', 'VARCHAR', 1, None, 0)
+(6, 'is_active', 'BOOLEAN', 0, None, 0)
+(7, 'is_verified', 'BOOLEAN', 0, None, 0)
+(8, 'created_at', 'DATETIME', 0, None, 0)
+
+Schema for profiles:
+(0, 'id', 'INTEGER', 1, None, 1)
+(1, 'user_id', 'INTEGER', 0, None, 0)
+(2, 'gender', 'VARCHAR', 1, None, 0)
+(3, 'dob', 'VARCHAR', 1, None, 0)
+(4, 'district', 'VARCHAR', 0, None, 0)
+(5, 'religion', 'VARCHAR', 0, None, 0)
+(6, 'language', 'VARCHAR', 0, None, 0)
+(7, 'about', 'TEXT', 0, None, 0)
+(8, 'show_photos', 'BOOLEAN', 0, None, 0)
+(9, 'show_district', 'BOOLEAN', 0, None, 0)
+
+Schema for interests:
+(0, 'id', 'INTEGER', 1, None, 1)
+(1, 'from_user_id', 'INTEGER', 1, None, 0)
+(2, 'to_user_id', 'INTEGER', 1, None, 0)
+(3, 'status', 'VARCHAR', 0, None, 0)
+(4, 'created_at', 'DATETIME', 0, None, 0)

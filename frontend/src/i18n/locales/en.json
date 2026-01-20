@@ -1,0 +1,236 @@
+{
+    "nav": {
+        "home": "Home",
+        "browse": "Browse Profiles",
+        "pricing": "Pricing",
+        "about": "About Us",
+        "contact": "Contact",
+        "login": "Login",
+        "register": "Register",
+        "myProfile": "My Profile",
+        "logout": "Logout"
+    },
+    "home": {
+        "hero": {
+            "title": "Find Your",
+            "highlight": "Perfect Match",
+            "subtitle": "Sri Lanka's most trusted matrimony platform. Join thousands of happy couples who found their life partner with us.",
+            "cta": "Start Your Journey",
+            "browse": "Browse Profiles"
+        },
+        "stats": {
+            "members": "Active Members",
+            "marriages": "Successful Marriages",
+            "satisfaction": "Satisfaction Rate",
+            "support": "Support"
+        },
+        "features": {
+            "title": "Why Choose Kapukam?",
+            "subtitle": "We provide the best features to help you find your perfect match",
+            "verified": {
+                "title": "Verified Profiles",
+                "description": "All profiles are verified by our team to ensure authenticity and trust."
+            },
+            "matching": {
+                "title": "Smart Matching",
+                "description": "Our AI-powered algorithm finds the most compatible matches for you."
+            },
+            "privacy": {
+                "title": "Privacy Protected",
+                "description": "Your personal information is always secure and protected."
+            },
+            "communication": {
+                "title": "Easy Communication",
+                "description": "Connect with potential matches through our secure messaging system."
+            }
+        },
+        "howItWorks": {
+            "title": "How It Works",
+            "step1": {
+                "title": "Register",
+                "description": "Create your profile with your details and preferences."
+            },
+            "step2": {
+                "title": "Browse",
+                "description": "Search and filter profiles that match your criteria."
+            },
+            "step3": {
+                "title": "Connect",
+                "description": "Send interests and start conversations with matches."
+            },
+            "step4": {
+                "title": "Meet",
+                "description": "Meet your match and begin your journey together."
+            }
+        },
+        "testimonials": {
+            "title": "Success Stories",
+            "subtitle": "Hear from couples who found their soulmate with Kapukam",
+            "1": "We found each other on Kapukam and got married within 6 months. Thank you for making our dreams come true!",
+            "2": "The verification process gave us confidence. We are happily married now!",
+            "3": "Best matrimony platform in Sri Lanka. Highly recommended for genuine matches."
+        },
+        "cta": {
+            "title": "Ready to Find Your Soulmate?",
+            "description": "Join thousands of happy couples who found their life partner with Kapukam.",
+            "button": "Register Now"
+        }
+    },
+    "browse": {
+        "title": "Browse Profiles",
+        "subtitle": "Find your perfect match from thousands of verified profiles",
+        "filterProfiles": "Filter Profiles",
+        "gender": "Gender",
+        "district": "District",
+        "filters": "Filters"
+    },
+    "login": {
+        "title": "Welcome Back",
+        "subtitle": "Sign in to continue your journey",
+        "email": "Email Address",
+        "emailPlaceholder": "Enter your email",
+        "password": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot Password?",
+        "submit": "Sign In",
+        "or": "OR",
+        "noAccount": "Don't have an account?",
+        "registerNow": "Register Now"
+    },
+    "register": {
+        "title": "Create Account",
+        "subtitle": "Start your journey to find your perfect match",
+        "step1": {
+            "title": "Basic Information"
+        },
+        "step2": {
+            "title": "Personal Details"
+        },
+        "step3": {
+            "title": "Location & Contact"
+        },
+        "step4": {
+            "title": "Profile Information"
+        },
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "gender": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "dateOfBirth": "Date of Birth",
+        "religion": "Religion",
+        "selectReligion": "Select Religion",
+        "caste": "Caste",
+        "district": "District",
+        "selectDistrict": "Select District",
+        "city": "City",
+        "phone": "Phone Number",
+        "education": "Education",
+        "profession": "Profession",
+        "height": "Height",
+        "aboutMe": "About Me",
+        "aboutMePlaceholder": "Tell us about yourself...",
+        "next": "Next",
+        "back": "Back",
+        "submit": "Create Account",
+        "haveAccount": "Already have an account?",
+        "loginNow": "Login Now"
+    },
+    "about": {
+        "title": "About Kapukam",
+        "subtitle": "Sri Lanka's most trusted matrimonial platform helping people find their perfect life partner since 2010.",
+        "mission": {
+            "title": "Our Mission",
+            "desc": "To help every Sri Lankan find their perfect life partner through a safe, trustworthy, and modern platform that respects cultural values while embracing technology."
+        },
+        "values": {
+            "title": "Our Values",
+            "love": {
+                "title": "Love",
+                "desc": "We believe in the power of love to transform lives."
+            },
+            "trust": {
+                "title": "Trust",
+                "desc": "Building trust through verified profiles and secure platform."
+            },
+            "culture": {
+                "title": "Culture",
+                "desc": "Respecting and celebrating Sri Lankan traditions."
+            },
+            "quality": {
+                "title": "Quality",
+                "desc": "Providing premium service for premium matches."
+            }
+        },
+        "team": {
+            "title": "Our Team",
+            "ceo": "Founder & CEO",
+            "cto": "Chief Technology Officer",
+            "operations": "Operations Director"
+        }
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+        "sendMessage": "Send us a Message",
+        "name": "Your Name",
+        "emailLabel": "Email Address",
+        "subject": "Subject",
+        "message": "Your Message",
+        "send": "Send Message",
+        "success": "Message sent successfully!",
+        "info": "Contact Information",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email",
+        "hours": "Working Hours",
+        "followUs": "Follow Us"
+    },
+    "footer": {
+        "description": "Sri Lanka's most trusted matrimonial platform helping you find your perfect life partner.",
+        "company": "Company",
+        "about": "About Us",
+        "contact": "Contact",
+        "careers": "Careers",
+        "support": "Support",
+        "help": "Help Center",
+        "safety": "Safety Tips",
+        "faq": "FAQ",
+        "legal": "Legal",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "cookies": "Cookie Policy",
+        "rights": "All rights reserved."
+    },
+    "pricing": {
+        "title": "Choose Your Perfect Plan",
+        "subtitle": "Select the plan that best suits your needs and start your journey to finding your perfect match",
+        "mostPopular": "Most Popular",
+        "currentPlan": "Current Plan",
+        "perMonth": "per month",
+        "selectPlan": "Select Plan",
+        "upgrading": "Upgrading...",
+        "upgradeSuccess": "Successfully upgraded your plan!",
+        "upgradeFailed": "Failed to upgrade plan. Please try again.",
+        "needHelp": "Need help choosing the right plan?",
+        "contactUs": "Contact Us",
+        "plans": {
+            "free": {
+                "name": "Free"
+            },
+            "basic": {
+                "name": "Basic"
+            },
+            "standard": {
+                "name": "Standard"
+            },
+            "premium": {
+                "name": "Premium"
+            }
+        }
+    }
+}
